@@ -2,7 +2,7 @@ import webbrowser
 import time
 
 # Set the number of tabs to open
-num_tabs = 50
+num_tabs = 75
 
 for _ in range(num_tabs):
     webbrowser.open_new_tab('https://www.google.com')
